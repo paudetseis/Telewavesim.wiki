@@ -34,8 +34,7 @@ In the `Jupiter` notebooks you will find a folder named `models` where a few exa
 ################################################
 ```
 
-Note that the code requires 8 items per layer, *regardless of
-whether the variable is meaningless* (it will simply be ignored).
+Note that the code requires 8 entries per layer, *regardless of whether or not the variable is required* (it will simply be ignored if it's not).
 
 Let us break down each line, depending on how you set `Layer flag`:
 
