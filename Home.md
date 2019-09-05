@@ -34,6 +34,7 @@ In the `Jupiter` notebooks you will find a folder named `models` where a few exa
 ################################################
 ```
 
+The header is not required and can be deleted when you become familiar with the various definitions. 
 Note that the code requires 8 entries per layer, *regardless of whether or not the variable is required* (it will simply be ignored if it's not).
 
 Let us break down each line, depending on how you set `Layer flag`:
@@ -69,3 +70,6 @@ The module `Telewavesim.elast` contains the definition of the stiffness matrices
 In this case the software requires entries in column 0 (`Thickness`), column 4 (an abbreviation among the above options), and optionally columns 6 and 7 if you wish to rotate the corresponding tensor about two axes (trend and plunge of the equivalent of the symmetry axis in transverse isotropy). Columns 1 to 3 can be set to any numerical value and will be ignored by the software.
 
 Enjoy!
+
+## References
+1. Porter, R., Zandt, G., & McQuarrie, N. (2011). Pervasive lower-crustal seismic anisotropy in Southern California: Evidence for underplated schists and active tectonics. Lithosphere, 3(3), 201-220. https://doi.org/10.1130/L126.1
